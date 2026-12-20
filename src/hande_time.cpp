@@ -39,7 +39,7 @@ constexpr uint32_t kZoneRefreshMs = 6UL * 3600000UL;  // a zone learned in this 
 constexpr uint32_t kRetryFirstMs = 60000;              // a failed lookup: again after 1, 2, 4 ... min, at most 6 h
 constexpr uint32_t kRetryMaxMs = kZoneRefreshMs;
 
-const char* s_user_agent = "GeoQuake-Lite";
+const char* s_user_agent = "GeoQuake";
 SemaphoreHandle_t s_lock = nullptr;  // TZ changes and every local-time conversion (newlib keeps one TZ state)
 SemaphoreHandle_t s_adopt_lock = nullptr;  // one adopt() at a time, decision to flash write (priority survives reboot)
 Record s_record = {};                // what is applied (guarded by s_lock)

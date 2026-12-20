@@ -345,7 +345,7 @@ void setup() {
     Serial.begin(115200);
     PERF_PROBE_INIT();
     loop_task_handle = xTaskGetCurrentTaskHandle();
-    Serial.printf("[BUILD] GeoQuake Lite %s %s\n", __DATE__, __TIME__);
+    Serial.printf("[BUILD] GeoQuake %s %s\n", __DATE__, __TIME__);
     crash_trace_report_and_reset();
 
     board_profile_load();
@@ -383,7 +383,7 @@ void setup() {
     orientation_init(); // Initialize QMI8658 6-axis auto-rotation
 
     // Time service (hande_time.h): RTC + the board's stored zone, before any task reads the time.
-    hande_time_begin("GeoQuake-Lite/" FIRMWARE_VERSION_STRING);
+    hande_time_begin("GeoQuake/" FIRMWARE_VERSION_STRING);
 
 #if MAP_TEST_MODE
     // Skip everything and show map directly with test earthquakes
@@ -394,7 +394,7 @@ void setup() {
     const bool startup_tasks_ready = true;
 #else
     splash_screen_show();
-    splash_screen_update("Starting GeoQuake Lite...", 15);
+    splash_screen_update("Starting GeoQuake...", 15);
     wifi_init();
 
     // Boot-time shared-network retries are synchronous and can legitimately

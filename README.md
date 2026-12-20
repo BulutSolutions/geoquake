@@ -1,12 +1,12 @@
-# GeoQuake Lite
+# GeoQuake
 
-Live earthquakes on a desk AMOLED.
+A live earthquake map for the Waveshare ESP32-S3-Touch-AMOLED-2.16. **Zoom from 1× to 32× without a microSD card.** All six map levels fit in the board’s internal flash. Live earthquake reports need Wi-Fi.
 
-![GeoQuake Lite on the Waveshare ESP32-S3-Touch-AMOLED-2.16](docs/geoquake-lite.gif)
+[Install in Chrome or Edge](https://bulutsolutions.github.io/geoquake/) · [Watch the 44-second walkthrough](https://github.com/BulutSolutions/geoquake/raw/main/docs/geoquake.mp4)
 
-https://github.com/user-attachments/assets/c72df763-f46e-419e-ac80-ba9484ac7dbf
+<img src="docs/quake.png" width="360" height="360" alt="GeoQuake emulator showing recent earthquakes around the Pacific">
 
-[Watch the demo video](https://github.com/BulutSolutions/geoquake-lite/raw/main/docs/geoquake-lite-demo.mp4) (56 s, filmed on the actual board, no sound)
+*Emulator preview with sample data. The map uses Natural Earth data.*
 
 ## What it does
 
@@ -23,13 +23,17 @@ https://github.com/user-attachments/assets/c72df763-f46e-419e-ac80-ba9484ac7dbf
 
 ## Install
 
-Open the browser installer at **https://bulutsolutions.github.io/geoquake-lite/** in Chrome or Edge on a
+Open the browser installer at **https://bulutsolutions.github.io/geoquake/** in Chrome or Edge on a
 desktop computer, connect the board over USB-C, and follow the page. The
 installer also asks for your Wi-Fi details right after flashing.
 
 > **Warning:** installing erases everything on the board: any other firmware
 > and its settings, saved Wi-Fi networks, and files in its flash.
 > Back up anything you want to keep before you start.
+
+### Already running GeoQuake Lite?
+
+This is the same standalone project under a shorter name. Version 1.0.3 already includes 32× zoom. You can keep using it. The installer may treat the new name as a fresh installation and erase your settings. Back up your data before changing firmware.
 
 ## Wi-Fi
 
@@ -57,7 +61,7 @@ Flash the four images at these offsets:
 | `littlefs.bin` | `0x410000` |
 
 The LittleFS image contains the map pack at
-`/GeoQuakeLite/tiles/core.pak`.
+`/GeoQuakeLite/tiles/core.pak`. This internal path and the PlatformIO environment name keep their original spelling for compatibility.
 
 ## Map
 
@@ -79,7 +83,7 @@ Earthquake data comes from the USGS. See `THIRD_PARTY_NOTICES.md` and
 
 ## License
 
-GeoQuake Lite is released under the MIT license. See `LICENSE`. Third-party
+GeoQuake is released under the MIT license. See `LICENSE`. Third-party
 components keep their own licenses; see `THIRD_PARTY_NOTICES.md`.
 
 ## Contact

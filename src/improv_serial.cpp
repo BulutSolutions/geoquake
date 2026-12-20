@@ -38,7 +38,7 @@ constexpr size_t kPacketBufferSize = 272;  // 6 + 3 header bytes + 255 data + 1 
 constexpr size_t kFrameBytes = 6 + 3 + 255 + 1;
 constexpr uint32_t kWriteLockTimeoutMs = 1000;
 constexpr uint32_t kImprovWifiTimeoutMs = 20000;      // the browser gives up after ~30 s
-constexpr const char* kDeviceName = "GeoQuake Lite";  // firmware name and device name
+constexpr const char* kDeviceName = "GeoQuake";  // firmware name and device name
 constexpr const char* kChipName = "ESP32-S3";
 
 uint8_t s_packet[kPacketBufferSize];

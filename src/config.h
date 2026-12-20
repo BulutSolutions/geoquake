@@ -54,4 +54,4 @@
 
 // 8. Install page (ESP Web Tools: flash + Improv Wi-Fi over USB serial)
 // Placeholder until the public address exists; shown on the Wi-Fi help screen.
-#define INSTALL_PAGE_URL "https://bulutsolutions.github.io/geoquake-lite/"
+#define INSTALL_PAGE_URL "https://bulutsolutions.github.io/geoquake/"

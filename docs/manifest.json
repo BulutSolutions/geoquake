@@ -1,15 +1,15 @@
 {
-  "name": "GeoQuake Lite",
-  "version": "1.0.3",
+  "name": "GeoQuake",
+  "version": "1.0.4",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "firmware/1.0.3/bootloader.bin", "offset": 0 },
-        { "path": "firmware/1.0.3/partitions.bin", "offset": 32768 },
-        { "path": "firmware/1.0.3/firmware.bin", "offset": 65536 },
-        { "path": "firmware/1.0.3/littlefs.bin", "offset": 4259840 }
+        { "path": "firmware/1.0.4/bootloader.bin", "offset": 0 },
+        { "path": "firmware/1.0.4/partitions.bin", "offset": 32768 },
+        { "path": "firmware/1.0.4/firmware.bin", "offset": 65536 },
+        { "path": "firmware/1.0.4/littlefs.bin", "offset": 4259840 }
       ]
     }
   ]

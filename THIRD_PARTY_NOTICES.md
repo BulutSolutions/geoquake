@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-GeoQuake Lite is MIT licensed (see `LICENSE`). It is built with the open-source software, fonts and data listed below. Every component keeps its own license. The full license texts, with their copyright lines, are in `licenses/THIRD_PARTY_LICENSES.txt`.
+GeoQuake is MIT licensed (see `LICENSE`). It is built with the open-source software, fonts and data listed below. Every component keeps its own license. The full license texts, with their copyright lines, are in `licenses/THIRD_PARTY_LICENSES.txt`.
 
 ## Software
 
@@ -51,5 +51,5 @@ GeoQuake Lite is MIT licensed (see `LICENSE`). It is built with the open-source 
 - The font and icon files in this repository are modified (subset) versions of the originals, converted with lv_font_conv (https://github.com/lvgl/lv_font_conv). DSEG7 Classic and Orbitron carry a Reserved Font Name, so their converted subsets are shipped under the different names font_seg7_48 and font_orb_28.
 - src/es8311/es8311.c is modified: Arduino Wire I2C adaptation (2026).
 - src/icons/icon_material_*.c are generated subsets of Google Material Symbols.
-- The Arduino core for the ESP32 is used under the GNU LGPL 2.1 or later. This repository publishes the complete source of GeoQuake Lite and pins the core version, so anyone can rebuild and relink the firmware with a modified core.
+- The Arduino core for the ESP32 is used under the GNU LGPL 2.1 or later. This repository publishes the complete source of GeoQuake and pins the core version, so anyone can rebuild and relink the firmware with a modified core.
 - The SD library vendored in lib/SD comes from the Arduino core and its file headers are Apache-2.0.

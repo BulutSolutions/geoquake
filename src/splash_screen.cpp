@@ -300,7 +300,7 @@ void splash_screen_show() {
 
     // 2. Main Title (Bruno Ace 32)
     s_title_label = lv_label_create(s_splash_root);
-    lv_label_set_text(s_title_label, "GEOQUAKE LITE");
+    lv_label_set_text(s_title_label, "GEOQUAKE");
     lv_obj_set_style_text_font(s_title_label, &font_bruno_32, 0);
     lv_obj_set_style_text_color(s_title_label, lv_color_hex(0xFFFFFF), 0);
     lv_obj_set_style_text_letter_space(s_title_label, 2, 0);

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds GeoQuake Lite's third-party notices from what the firmware actually links.
+"""Builds GeoQuake's third-party notices from what the firmware actually links.
 
 Reads the geoquake_lite linker map (.pio/build/geoquake_lite/firmware.map, so build the firmware first: `pio run -e
 geoquake_lite`), maps every linked archive to a component below and fails when an archive is not listed: a new library
@@ -158,7 +158,7 @@ NOTES = [
     "src/es8311/es8311.c is modified: Arduino Wire I2C adaptation (2026).",
     "src/icons/icon_material_*.c are generated subsets of Google Material Symbols.",
     "The Arduino core for the ESP32 is used under the GNU LGPL 2.1 or later. This repository publishes the complete "
-    "source of GeoQuake Lite and pins the core version, so anyone can rebuild and relink the firmware with a "
+    "source of GeoQuake and pins the core version, so anyone can rebuild and relink the firmware with a "
     "modified core.",
     "The SD library vendored in lib/SD comes from the Arduino core and its file headers are Apache-2.0.",
 ]
@@ -217,7 +217,7 @@ def main():
                 sys.exit(f"{c['name']}: missing license text tools/notices/licenses/{f}")
 
     md = ["# Third-Party Notices", "",
-          "GeoQuake Lite is MIT licensed (see `LICENSE`). It is built with the open-source software, fonts and data "
+          "GeoQuake is MIT licensed (see `LICENSE`). It is built with the open-source software, fonts and data "
           "listed below. Every component keeps its own license. The full license texts, with their copyright lines, "
           "are in `licenses/THIRD_PARTY_LICENSES.txt`.", ""]
     for key, title in SECTIONS:

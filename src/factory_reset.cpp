@@ -26,7 +26,7 @@ bool clear_namespace(const char* name) {
 }  // namespace
 
 bool geoquake_factory_reset() {
-    Serial.println("[FACTORY_RESET] GeoQuake Lite reset started");
+    Serial.println("[FACTORY_RESET] GeoQuake reset started");
 
     // This clears gql_cfg and writes known defaults back. It does not touch the map filesystem.
     settings_reset_to_defaults(false);

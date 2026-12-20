@@ -52,7 +52,7 @@ void geoquake_system_menu_init() {
     config.app_name = HANDE_APP_NAME;
     config.accent = s_accent;
     config.reset_text =
-        "Clears GeoQuake Lite settings, time zone\nand the saved Wi-Fi network.\nMaps stay.";
+        "Clears GeoQuake settings, time zone\nand the saved Wi-Fi network.\nMaps stay.";
     config.factory_reset = geoquake_factory_reset;
     config.wake_display = wake_display;
     config.on_open = on_open;

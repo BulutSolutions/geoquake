@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Release consistency checks for GeoQuake Lite.
+"""Release consistency checks for GeoQuake.
 
 Checks the partition table, the version in src/version.h and docs/manifest.json, the manifest parts, the map pack
 and (when they exist) the build outputs. Prints one PASS, FAIL or SKIP line per check and a final RESULT line.
